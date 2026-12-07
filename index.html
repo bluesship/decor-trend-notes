@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decor Trend Notes — Personal Interior & Wall Art Research Tool</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #222;
+      background: #fafafa;
+    }
+    header { border-bottom: 1px solid #e5e5e5; padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { font-size: 1.75rem; margin: 0 0 6px; }
+    .subtitle { color: #666; margin: 0; font-size: 0.98rem; }
+    h2 { font-size: 1.15rem; margin-top: 28px; }
+    ul { padding-left: 20px; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e5e5; font-size: 0.9rem; color: #666; }
+    a { color: #0a58ca; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Decor Trend Notes</h1>
+    <p class="subtitle">A private, single-user research utility for interior design and minimalist wall art trend analysis.</p>
+  </header>
+
+  <main>
+    <h2>Purpose</h2>
+    <p>
+      Decor Trend Notes is a personal internal research tool created to study seasonal interior design,
+      minimalist wall print styles, and color palette trends using official Pinterest API v5 read-only endpoints.
+    </p>
+
+    <h2>How Pinterest API Is Used</h2>
+    <ul>
+      <li>Reads official Pinterest trending keywords (<code>user_accounts:read</code>) to monitor seasonal decor interest shifts.</li>
+      <li>Reads the developer's own saved boards and Pins (<code>boards:read</code>, <code>pins:read</code>) to organize personal design moodboards locally.</li>
+      <li>Operates strictly in read-only mode for a single authenticated account; it does not offer public logins, automated posting, or third-party account management.</li>
+    </ul>
+
+    <h2>Privacy &amp; Compliance</h2>
+    <p>
+      This utility does not collect, share, or sell any third-party user data. Full details are available in our
+      <a href="./privacy.html">Privacy Policy</a>.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Decor Trend Notes &middot; <a href="./privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
